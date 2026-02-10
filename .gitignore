@@ -1,0 +1,5 @@
+file-encryptor
+src/*.o
+*.enc
+*.bin
+.DS_Store
